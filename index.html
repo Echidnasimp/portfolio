@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dhaker Iyad Nejah’s research portfolio for TU Delft’s PhD in Multi-Agent Systems for Human–Building Coordination.">
+  <title>Dhaker Iyad Nejah | TU Delft Research Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172a33;
+      --muted: #435862;
+      --accent: #115955;
+      --line: #cbd9dc;
+      --soft: #edf5f4;
+      --white: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    .wrap {
+      width: min(100% - 3rem, 67rem);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: clamp(2.5rem, 7vw, 4.5rem) 0 1.25rem;
+      background: var(--soft);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .vacancy {
+      margin: 0 0 .45rem;
+      color: var(--accent);
+      font-size: .9375rem;
+      font-weight: 650;
+    }
+
+    h1, h2 {
+      color: var(--ink);
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 600;
+    }
+
+    header p.position {
+      margin: .7rem 0 1.3rem;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem 1.25rem;
+      margin: 0;
+      padding: .8rem 0 0;
+      border-top: 1px solid var(--line);
+      list-style: none;
+    }
+
+    a { color: var(--accent); text-underline-offset: .15em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .skip {
+      position: absolute;
+      top: .5rem;
+      left: .5rem;
+      padding: .5rem .85rem;
+      background: var(--white);
+      transform: translateY(-160%);
+      z-index: 1;
+    }
+
+    .skip:focus { transform: none; }
+
+    main { padding-bottom: 3.5rem; }
+
+    section {
+      padding: 2.4rem 0 2.6rem;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 1rem;
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
+      gap: .5rem 1.25rem;
+      margin: 0;
+    }
+
+    dt { color: var(--muted); font-weight: 650; }
+    dd { margin: 0; }
+    .prose { max-width: 74ch; }
+    .prose p { margin: 0 0 1rem; }
+    .prose p:last-child { margin-bottom: 0; }
+
+    .table-scroll {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: .45rem;
+    }
+
+    table {
+      width: 100%;
+      min-width: 39rem;
+      border-collapse: collapse;
+      font-size: 1rem;
+    }
+
+    th, td {
+      padding: .78rem 1rem;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    thead th { background: var(--soft); color: var(--accent); }
+    tbody th { width: 24%; font-weight: 650; }
+    tbody td:last-child, thead th:last-child { width: 22%; }
+    tbody tr:last-child > * { border-bottom: 0; }
+    td a { display: inline-block; }
+    td a + a { margin-top: .25rem; }
+
+    @media (max-width: 36rem) {
+      .wrap { width: calc(100% - 2rem); }
+      dl { grid-template-columns: 1fr; gap: .12rem; }
+      dd + dt { margin-top: .6rem; }
+      section { padding-block: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to portfolio</a>
+  <header>
+    <div class="wrap">
+      <p class="vacancy">TU Delft PhD application · Vacancy 4169</p>
+      <h1>Dhaker Iyad Nejah</h1>
+      <p class="position">Multi-Agent Systems for Human–Building Coordination</p>
+      <nav aria-label="Portfolio sections">
+        <ul>
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#motivation">Motivation</a></li>
+          <li><a href="#technical-skills">Technical skills</a></li>
+          <li><a href="#experience-and-fit">Experience and fit</a></li>
+          <li><a href="#selected-work">Selected work and code</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section id="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title">Profile</h2>
+      <dl>
+        <dt>Master’s degree</dt>
+        <dd>Computer Science, Data Science track · Awarded September 2026</dd>
+        <dt>University</dt>
+        <dd>Nantes Université / Polytech Nantes, France</dd>
+        <dt>Master’s thesis</dt>
+        <dd><em>Metamodel-Guided Ontology Construction and Population for Life Cycle Assessment Using Large Language Models and Retrieval-Augmented Generation</em> (English translation)</dd>
+        <dt>Earliest possible start</dt>
+        <dd>Available immediately, with flexibility on the agreed start date.</dd>
+      </dl>
+    </section>
+
+    <section id="motivation" aria-labelledby="motivation-title">
+      <h2 id="motivation-title">Motivation</h2>
+      <div class="prose">
+        <p>At LS2N, I built a taxonomy generation pipeline for ANR i-DAVE, a project that aims to make industrial life cycle assessments more reliable. One generated category, “market process”, passed our automated checks. A CETIM reviewer questioned its place in the taxonomy. That review made me ask what evidence people need to assess an AI recommendation. At TU Delft, I want to study how building occupants can inspect and correct the assumptions behind the actions agents propose.</p>
+        <p>I would start with a shared meeting room where heating and ventilation agents have incomplete occupancy data. A shared knowledge graph would record the readings, preferences and rules each agent used. In simulation, I would vary the delay in occupancy readings and measure the effects on energy use, indoor CO₂ and thermal comfort. I would then prototype an interface to test whether occupants can spot an outdated reading, correct it and understand how both agents revise their proposals.</p>
+        <p>I would bring experience in Python prototyping, knowledge graph validation and evaluation with domain experts. I look forward to working with the consortium’s building scientists to test how those explanations support decisions in occupied spaces.</p>
+      </div>
+    </section>
+
+    <section id="technical-skills" aria-labelledby="technical-skills-title">
+      <h2 id="technical-skills-title">Technical skills</h2>
+      <div class="table-scroll" role="region" aria-label="Technical skills table" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Language, framework or tool</th><th scope="col">Past project</th><th scope="col">Evidence</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python and FastAPI</th>
+              <td>Built an ingestion workflow and a search API for OCR text from three Gallica volumes, with links to the original scans.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker">Tunisian Archives Explorer</a></td>
+            </tr>
+            <tr>
+              <th scope="row">PostgreSQL and pgvector</th>
+              <td>Used PostgreSQL and pgvector to index page-linked text for the local multilingual retrieval experiments in Tunisian Archives Explorer.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker/blob/main/reports/retrieval_baseline.md">Public BM25 baseline</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Haystack and hybrid retrieval</th>
+              <td>Combined BM25 and dense retrieval over technical references and evaluated how retrieval affected taxonomy generation across nine life cycle assessment concepts.</td>
+              <td><a href="https://anr.fr/Projet-ANR-23-CE10-0020">i-DAVE project context</a></td>
+            </tr>
+            <tr>
+              <th scope="row">RDF, OWL, SPARQL and SHACL</th>
+              <td>Mapped concepts from external references into a common metamodel and validated generated life cycle assessment taxonomies with SHACL and ontology reasoners.</td>
+              <td><a href="https://anr.fr/Projet-ANR-23-CE10-0020">i-DAVE project context</a></td>
+            </tr>
+            <tr>
+              <th scope="row">LinkML and OntoGPT/SPIRES</th>
+              <td>Prototyped schema-guided extraction from a technical slide deck, yielding 14 individuals and 15 relationships in an OWL representation.</td>
+              <td><a href="#ontology-population">Ontology population prototype</a></td>
+            </tr>
+            <tr>
+              <th scope="row">scikit-learn</th>
+              <td>Compared four text classifiers for recipe categorisation on the DEFT corpus using TF-IDF and Word2Vec features and evaluated their F1 scores.</td>
+              <td>Nantes Université coursework</td>
+            </tr>
+            <tr>
+              <th scope="row">Q-learning</th>
+              <td>Applied Q-learning in a game AI project during my computer science studies.</td>
+              <td>Nantes Université coursework</td>
+            </tr>
+            <tr>
+              <th scope="row">Git and automated testing</th>
+              <td>Versioned ingestion workflows and documented the ranking benchmark. The local Tunisian Archives Explorer checkout passed 274 automated tests.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker">Repository and baseline documentation</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="experience-and-fit" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience and fit</h2>
+      <div class="table-scroll" role="region" aria-label="Experience and fit table" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Requirement or research activity</th><th scope="col">Experience and contribution</th><th scope="col">Evidence</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Shared semantics for building agents</th>
+              <td>Agents need consistent meanings for spaces, equipment and rules. I aligned concepts from technical references under a common metamodel and validated nine life cycle assessment taxonomies.</td>
+              <td><a href="https://anr.fr/Projet-ANR-23-CE10-0020">i-DAVE project context</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Explanations people can inspect</th>
+              <td>Occupants need a basis for challenging a recommendation. I compared automated checks with expert review and studied why a formally valid process category failed that review.</td>
+              <td><a href="#evalllm-paper">EvalLLM paper on evaluation practices</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Evaluation under incomplete information</th>
+              <td>Missing observations can change what supports a proposal. I compared three retrieval methods on 30 questions and examined cases where the system missed the target page.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker/blob/main/reports/retrieval_baseline.md">Public retrieval baseline report</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Reproducible prototypes</th>
+              <td>Follow-up experiments need repeatable results. I documented the archive ingestion and evaluation workflows and consolidated 63 automated tests for the separate i-DAVE pipeline.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker">Archive search API and baseline</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Building simulation and occupant feedback</th>
+              <td>Testing recommendations requires building models and input from occupants. These are new research areas for me, and I would develop them with the consortium’s specialists.</td>
+              <td><a href="#motivation">Proposed pilot study</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="selected-work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work and code</h2>
+      <div class="table-scroll" role="region" aria-label="Selected work and code table" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Project or publication</th><th scope="col">Individual contribution</th><th scope="col">Link to work or code</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Tunisian Archives Explorer</th>
+              <td>I built the ingestion and search API and benchmarked retrieval. In the local comparison, dense search returned the target page in the top five for 26 of 30 questions.</td>
+              <td><a href="https://github.com/Echidnasimp/archivecheker">GitHub repository (public baseline)</a></td>
+            </tr>
+            <tr id="evalllm-paper">
+              <th scope="row">EvalLLM workshop paper (2026)</th>
+              <td>As first author, I reviewed what existing evaluation methods measure when language models generate ontologies for specialised domains.</td>
+              <td><a href="https://hal.science/hal-05708479">Paper on HAL</a><br><a href="https://evalllm2026.sciencesconf.org/program?lang=en">Workshop programme</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Master’s research · ANR i-DAVE</th>
+              <td>I developed and assessed a retrieval-augmented taxonomy pipeline, integrated external reference sources, and checked outputs through formal validation and domain expert review.</td>
+              <td><a href="https://anr.fr/Projet-ANR-23-CE10-0020">Project description</a><br><a href="https://github.com/Echidnasimp/archivecheker">Related public retrieval code</a></td>
+            </tr>
+            <tr id="ontology-population">
+              <th scope="row">Ontology population prototype</th>
+              <td>I used a LinkML schema to populate an ontology from a technical slide deck and validated the resulting graph of 60 RDF triples.</td>
+              <td><a href="#evalllm-paper">Related work on evaluating ontology generation</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
